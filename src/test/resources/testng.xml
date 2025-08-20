@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="API Suite">
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+    </listeners>
+    <test name="API Tests">
+        <classes>
+            <class name="tests.GetProductsTest"/>
+            <class name="tests.FormDataTest"/>
+            <class name="tests.JsonPayloadTest"/>
+        </classes>
+    </test>
+</suite>
